@@ -5,12 +5,8 @@ body {
     url(/Imagenes/mantis-hat-cursor.png) 0 0,
     auto;
 }
-h1 {
-  background-color: rgba(34, 7, 184, 0.542);
-  border: #08010b solid 5px;
-  border-radius: 25px;
-  text-align: center;
-}
+
+/* SHARED STYLES */
 .mantishat {
   width: 400px;
 }
@@ -22,4 +18,37 @@ h1 {
 }
 .bold {
   font-weight: bolder;
+}
+
+/* PAGE SPECIFIC */
+h1 {
+  background-color: rgba(13, 138, 227, 0.542);
+  border: #08010b solid 5px;
+  border-radius: 25px;
+  text-align: center;
+}
+.das-memory-spiel {
+  background-color: rgb(13, 138, 227, 0.542);
+  border-radius: 30px;
+  border: 5px solid rgba(8, 7, 7, 0.2);
+  height: 600px;
+  margin: 50px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  gap: 10px;
+}
+.card {
+  width: 20%;
+  aspect-ratio: 1/1;
+  border: 5px solid rgba(8, 7, 7, 0.2);
+  border-radius: 30px;
 }
