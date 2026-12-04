@@ -1,0 +1,25 @@
+body {
+  background-color: rgba(0, 255, 255, 0.944);
+  font-family: "Roboto", sans-serif;
+  cursor:
+    url(/Imagenes/mantis-hat-cursor.png) 0 0,
+    auto;
+}
+h1 {
+  background-color: rgba(34, 7, 184, 0.542);
+  border: #08010b solid 5px;
+  border-radius: 25px;
+  text-align: center;
+}
+.mantishat {
+  width: 400px;
+}
+.mantisspeech1 {
+  display: flex;
+}
+.mirrored {
+  transform: scaleX(-1);
+}
+.bold {
+  font-weight: bolder;
+}
