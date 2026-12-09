@@ -22,6 +22,9 @@ for (const card of cards) {
         setTimeout(() => {
           firstCard.classList.add("correct");
           secondCard.classList.add("correct");
+          if (cards.every((card) => card.classList.contains("correct"))) {
+            winMemoryspielGame();
+          }
         }, 1000);
       } else {
         setTimeout(() => {
@@ -32,10 +35,10 @@ for (const card of cards) {
     }
   });
 }
-function winGame1() {
-  const gotffried = document.querySelector(".appear-after-game1");
-  gotffried.classList.remove("appear-after-game1");
-  document.querySelector(".image-select").remove();
+function winMemoryspielGame() {
+  document.querySelector(".das-memory-spiel").remove();
+  const gotffried = document.querySelector(".memoryspiel-victory");
+  gotffried.classList.remove("memoryspiel-victory");
   gotffried.querySelector(".speech-bubble").scrollIntoView({
     behavior: "smooth",
     block: "center",

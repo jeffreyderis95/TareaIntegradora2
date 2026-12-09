@@ -187,3 +187,29 @@ h1 {
 .gottfried-the-interviewer {
   width: 400px;
 }
+.questions-container {
+  width: 100%;
+}
+.memoryspiel-victory {
+  display: none;
+}
+.vorstellungsgesprächspiel {
+  display: flex;
+  border: #8e2eb8 solid 5px;
+  border-radius: 25px;
+  padding: 30px;
+}
+.question {
+  font-size: 36px;
+  background-color: rgb(21, 126, 91);
+  border-radius: 25px;
+  margin-top: 20px;
+  padding: 20px;
+}
+.answer {
+  font-size: 25px;
+  background-color: aquamarine;
+  border-radius: 25px;
+  margin-top: 20px;
+  padding: 20px;
+}
