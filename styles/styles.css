@@ -213,3 +213,6 @@ h1 {
   margin-top: 20px;
   padding: 20px;
 }
+.answer:hover {
+  background-color: #8e2eb8;
+}
