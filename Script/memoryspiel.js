@@ -32,3 +32,13 @@ for (const card of cards) {
     }
   });
 }
+function winGame1() {
+  const gotffried = document.querySelector(".appear-after-game1");
+  gotffried.classList.remove("appear-after-game1");
+  document.querySelector(".image-select").remove();
+  gotffried.querySelector(".speech-bubble").scrollIntoView({
+    behavior: "smooth",
+    block: "center",
+    inline: "center",
+  });
+}
