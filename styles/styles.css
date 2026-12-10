@@ -11,6 +11,7 @@ body {
 
 main {
   max-width: 1200px;
+  padding-bottom: 200px;
 }
 
 /* SHARED STYLES */
@@ -19,6 +20,8 @@ main {
 }
 .mantisspeech {
   display: flex;
+  justify-content: center;
+  margin-top: 50px;
 }
 .mirrored {
   transform: scaleX(-1);
@@ -39,12 +42,25 @@ h1 {
   background-color: rgb(13, 138, 227, 0.542);
   border-radius: 30px;
   border: 5px solid rgba(8, 7, 7, 0.2);
-  margin: 50px 0;
+  margin: 50px auto;
   display: flex;
   flex-direction: column;
   align-items: center;
   padding: 10px;
   max-width: 800px;
+}
+
+.memoryspiel-victory-bubble:after {
+  content: "";
+  position: absolute;
+  right: -100px;
+  top: 60px;
+
+  width: 100px;
+  height: 40px;
+
+  background: white;
+  clip-path: polygon(0 0, 100% 100%, 0 100%);
 }
 
 .cards-container {
@@ -184,6 +200,7 @@ h1 {
   background: white;
   clip-path: polygon(0 20px, 120px 100px, 0px 60px);
 }
+
 .gottfried-the-interviewer {
   width: 400px;
 }
@@ -258,11 +275,25 @@ h1 {
   clip-path: polygon(50% 0, 0 100%, 100% 100%);
 }
 
+.vorstellungsgesprächspiel-sehr-gut::after {
+  content: "";
+  position: absolute;
+  right: -100px;
+  top: 60px;
+
+  width: 100px;
+  height: 40px;
+
+  background: white;
+  clip-path: polygon(0 0, 100% 100%, 0 100%);
+}
+
 .the-interviewer-speech:empty {
   display: none;
 }
 .interview-victory {
   display: none;
+  margin-top: 50px;
 }
 .question-counter {
   font-size: 18px;
