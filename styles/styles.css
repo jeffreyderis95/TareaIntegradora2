@@ -1,5 +1,5 @@
 body {
-  background-color: rgba(0, 255, 255, 0.944);
+  background-color: rgba(188, 238, 238, 0.944);
   font-family: "Roboto", sans-serif;
   cursor:
     url(/Imagenes/mantis-hat-cursor.png) 0 0,
@@ -103,7 +103,7 @@ h1 {
   justify-content: center;
   align-items: center;
 
-  background-color: rgba(46, 204, 113, 0.85);
+  background-color: rgba(71, 103, 245, 0.85);
   color: white;
   font-size: 3rem;
   border-radius: 10px;
@@ -195,24 +195,94 @@ h1 {
 }
 .vorstellungsgesprächspiel {
   display: flex;
-  border: #8e2eb8 solid 5px;
+  border: rgb(13, 138, 227, 0.542) solid 5px;
   border-radius: 25px;
   padding: 30px;
+  background-color: rgba(169, 208, 236, 0.542);
 }
 .question {
   font-size: 36px;
-  background-color: rgb(21, 126, 91);
+  background-color: rgb(94, 117, 231);
   border-radius: 25px;
   margin-top: 20px;
   padding: 20px;
 }
 .answer {
   font-size: 25px;
-  background-color: aquamarine;
+  background-color: rgba(65, 155, 219, 0.542);
   border-radius: 25px;
   margin-top: 20px;
   padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
 }
 .answer:hover {
-  background-color: #8e2eb8;
+  background-color: #7bacd8;
+}
+.answer-letter {
+  background-color: rgba(6, 136, 229, 0.542);
+  color: #293d30;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  font-weight: bold;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+.the-interviewer-speech {
+  position: relative;
+  background-color: white;
+  color: #293d30;
+  border-radius: 20px;
+  padding: 20px;
+  margin: 20px;
+  font-size: 22px;
+  font-weight: bold;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.the-interviewer-speech::after {
+  content: "";
+  position: absolute;
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40px;
+  height: 21px;
+  background-color: white;
+  clip-path: polygon(50% 0, 0 100%, 100% 100%);
+}
+
+.the-interviewer-speech:empty {
+  display: none;
+}
+.interview-victory {
+  display: none;
+}
+.question-counter {
+  font-size: 18px;
+  font-weight: bold;
+  color: #16344d;
+  text-align: right;
+  margin-bottom: 10px;
+}
+
+.progress-bar {
+  background-color: white;
+  height: 15px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  background-color: rgba(13, 138, 227, 0.542);
+  height: 100%;
+  width: 0%;
+  border-radius: 20px;
+  transition: width 0.5s ease;
 }
